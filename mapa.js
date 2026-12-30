@@ -14,6 +14,8 @@ function iniciar(){
  camada=L.geoJSON(ZONAS_GEO,{style:estilo}).addTo(map);
  cidade();
  map.on("click",e=>mostrar(e.latlng));
+ const sat=()=>{const c=map.getCenter();el("sat").href="https://www.google.com/maps/@?api=1&map_action=map&center="+c.lat.toFixed(6)+","+c.lng.toFixed(6)+"&zoom="+Math.min(19,map.getZoom())+"&basemap=satellite"};
+ map.on("moveend",sat);sat();
 }
 function cidade(){const u=ZONAS_GEO.features.filter(f=>/^(ZCS|ZUM|ZR)/.test(f.properties.z));map.fitBounds(L.geoJSON(u).getBounds(),{padding:[0,0]});map.zoomIn(1,{animate:false})}
 function mostrar(ll,prefixo){
