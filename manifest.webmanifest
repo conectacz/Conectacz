@@ -1,0 +1,30 @@
+{
+ "name": "Conecta CZ",
+ "short_name": "Conecta CZ",
+ "description": "Serviços da Secretaria de Planejamento Urbano de Cajazeiras-PB",
+ "lang": "pt-BR",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#4b1d7a",
+ "theme_color": "#4b1d7a",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-mascara.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
